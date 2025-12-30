@@ -160,7 +160,7 @@ layout: none
 
     <!-- Photo -->
     <div class="photo-wrapper">
-      <img src="/assets/img/us.jpg" alt="Us ❤️">
+      <img src="{{ '/assets/img/us.jpg' | relative_url }}" />
     </div>
 
     <!-- Checklist -->
@@ -238,7 +238,7 @@ layout: none
 
   </div>
 
-  <script src="/assets/js/checklist.js"></script>
+  <script src="{{ '/assets/js/checklist.js' | relative_url }}"></script>
 
   <!-- Activate Twemoji -->
   <script>
